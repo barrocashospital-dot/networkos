@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "networkos-agent"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = ["httpx", "psutil"]
+
+[project.optional-dependencies]
+dev = ["pytest>=9,<10", "ruff"]
+
+[tool.setuptools.packages.find]
+include = ["networkos_agent*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
