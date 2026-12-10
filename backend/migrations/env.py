@@ -5,6 +5,7 @@ from sqlalchemy import create_engine, pool
 
 from app.core.config import DATA_DIR, Settings
 from app.db.base import Base
+from app.modules.devices import models as device_models  # noqa: F401
 
 config = context.config
 
